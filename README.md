@@ -51,7 +51,6 @@
   ├── 微波电子自旋共振与铁磁共振报告 Version1.pdf   # 实验 6 报告（最终版）
 ├──main
   ├── README.md
-└── LICENSE
 ```
 
 > hujr23-Reports-pdf目录下的 PDF 为**最终提交版本**，评分均为A(92 ~ 100)。
